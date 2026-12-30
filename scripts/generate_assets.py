@@ -16,14 +16,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = "ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 
-BG = "#0b0b0c"
-TEXT = "#ecebe7"
-MUTED = "#8a8a91"
-LINE = "#232327"
-TRACK = "#1d1d21"
+BG = "#1e1e2e"
+TEXT = "#cdd6f4"
+MUTED = "#bac2de"
+LINE = "#585b70"
+TRACK = "#1e1e21"
 SKIP_LANGS = {"HTML", "CSS", "SCSS"}
-RAMP = ["#d3c4ff", "#b9a1ff", "#9d7bff", "#7d58e8", "#5f3bbb", "#42288a"]
-ACCENT = "#9d7bff"
+RAMP = ["#b4befe", "#89b4fa", "#cba6f7", "#a6e3a1", "#fab387", "#f5e0dc"]
+ACCENT = "#89b4fa"
 
 
 def request(url, data=None):

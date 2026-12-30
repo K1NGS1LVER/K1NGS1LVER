@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" width="100%" height="auto">
-  <rect width="800" height="210" fill="#0b0b0c"/>
-  <rect x="48" y="62" width="4" height="76" fill="#9d7bff"/>
+  <rect width="800" height="210" fill="#1e1e2e"/>
+  <rect x="48" y="62" width="4" height="76" fill="#89b4fa"/>
 
-  <text x="72" y="100" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5" fill="#ecebe7">Daniel Paul</text>
-  <text x="72" y="128" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15" fill="#a8a8ae">Full-stack and AI/ML engineer</text>
-  <text x="72" y="152" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" fill="#8a8a91">Agentic workflows, on-device RAG, high-throughput backends.</text>
+  <text x="72" y="100" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5" fill="#cdd6f4">Daniel Paul</text>
+  <text x="72" y="128" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="15" fill="#a6adc8">Full-stack and AI/ML engineer</text>
+  <text x="72" y="152" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" fill="#bac2de">Agentic workflows, on-device RAG, high-throughput backends.</text>
 
-  <line x1="48" y1="178" x2="752" y2="178" stroke="#232327" stroke-width="1"/>
+  <line x1="48" y1="178" x2="752" y2="178" stroke="#585b70" stroke-width="1"/>
 
-  <text x="48" y="200" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" fill="#8a8a91">Bengaluru, India</text>
-  <text x="752" y="200" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#8a8a91">github.com/K1NGS1LVER</text>
+  <text x="48" y="200" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" fill="#bac2de">Bengaluru, India</text>
+  <text x="752" y="200" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#bac2de">github.com/K1NGS1LVER</text>
 </svg>

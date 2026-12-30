@@ -18,7 +18,7 @@ jobs:
           github_user_name: K1NGS1LVER
           outputs: |
             assets/heatmap-light.svg?color_snake=#89b4fa&color_dots=#181825,#45475a,#585b70,#cba6f7,#89b4fa
-            assets/heatmap-dark.svg?palette=github-dark&color_snake=#89b4fa
+            assets/heatmap-dark.svg?color_snake=#89b4fa&color_dots=#11111b,#45475a,#585b70,#cba6f7,#89b4fa
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
